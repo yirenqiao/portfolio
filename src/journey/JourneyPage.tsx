@@ -54,7 +54,7 @@ export function JourneyPage() {
           <p>The other pictures were made with generative AI, or are calculated by this page while you watch.</p>
           <h3>How it was made</h3>
           <p>The page is written in React and TypeScript, and every scene is drawn with WebGL2, without a graphics library. The way from one scene to the next uses something inside the pictures: two circles that match, a blink, the light of a blind.</p>
-          <p>Theme and structure: Qiao Yiren. The code and the text were made with generative AI.</p>
+          <p>Theme and structure: Yiren Qiao. The code and the text were made with generative AI.</p>
         </section>
       </main>
       <Footer next={{ href: "../leak/", text: "Spilled" }} />

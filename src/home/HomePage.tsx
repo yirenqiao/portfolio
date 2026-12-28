@@ -31,7 +31,7 @@ export function HomePage() {
         <section className={flat ? "hero flat" : "hero"}>
           {!flat && <canvas ref={canvas} aria-hidden="true" />}
           <div className="intro">
-            <h1>Qiao Yiren</h1>
+            <h1>Yiren Qiao</h1>
             <p>I make web pages that turn real data into something you can watch, move and search.</p>
             <p className="small">MSc Advanced Cyber Security, King’s College London</p>
           </div>

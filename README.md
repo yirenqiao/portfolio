@@ -65,4 +65,4 @@ The browser tests run on a computer, on a phone, with motion switched off, and w
 - The fonts are Bodoni Moda and Instrument Sans, SIL Open Font License 1.1.
 - The sources of the facts in the journey are on its page.
 
-Theme and direction: Qiao Yiren. The code and the text were made with generative AI.
+Theme and direction: Yiren Qiao. The code and the text were made with generative AI.

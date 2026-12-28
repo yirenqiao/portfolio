@@ -38,7 +38,7 @@ export function LeakPage() {
         <section className="about">
           <h2>How it was made</h2>
           <p>The page is written in React and TypeScript. About 183,000 grains are drawn in real time with WebGL2, without a graphics library. React owns the text, the labels and the list. One loop outside React reads the scroll position and moves the grains.</p>
-          <p>Theme and direction: Qiao Yiren. The code and the text were made with generative AI.</p>
+          <p>Theme and direction: Yiren Qiao. The code and the text were made with generative AI.</p>
         </section>
       </main>
       <Footer next={{ href: "../journey/", text: "Where light goes" }} />

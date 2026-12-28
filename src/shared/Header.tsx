@@ -5,7 +5,7 @@ export function Header({ here }: Props) {
   const up = here === "home" ? "./" : "../";
   return (
     <header className="top">
-      {here !== "home" && <a className="name" href={up}>Qiao Yiren</a>}
+      {here !== "home" && <a className="name" href={up}>Yiren Qiao</a>}
       <nav aria-label="Works">{LINKS.map((l) => <a key={l.id} href={`${up}${l.id}/`} aria-current={here === l.id ? "page" : undefined}>{l.text}</a>)}</nav>
     </header>
   );
