@@ -73,7 +73,8 @@ export function runStory(o: StoryParts): (() => void) | null {
   function frame(now: number) {
     raf = 0; const dt = clamp((now - prev) / 1000, 0, 0.05); prev = now; if (o.still === undefined) time += dt;
     const g = goal(); s = o.still !== undefined ? g : o.calm ? Math.round(g) : Math.abs(g - s) > 1.5 ? g : lerp(s, g, 1 - Math.exp(-dt * 6));
-    if (intro < 1) intro = Math.min(1, intro + dt / 2.8);
+    // A reader who scrolls does not have to wait for the opening. On a slow computer it can take long.
+    if (intro < 1) intro = s > 0.02 ? 1 : Math.min(1, intro + dt / 2.8);
     const a = Math.min(LAST, Math.floor(s + 1e-4)), b = Math.min(LAST, a + 1), m = clamp(s - a), e = smooth(m), sway = o.calm ? 0 : 1;
     cam = between(cams[a]!, cams[b]!, e);
     cam.rot = [cam.rot[0] + (pointer.nx * 0.08 + Math.sin(time * 0.21) * 0.025) * sway, cam.rot[1] - pointer.ny * 0.03 * sway];
