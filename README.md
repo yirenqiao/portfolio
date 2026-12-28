@@ -50,7 +50,7 @@ npm ci
 npm run dev                                        # http://localhost:5173
 npm run build                                      # the finished pages, in dist/
 npm test                                           # 9 tests of the data, the scroll and the list
-npx playwright install chromium && npm run e2e     # 13 tests, each in 4 kinds of browser
+npx playwright install chromium && npm run e2e     # 13 tests, each in 4 setups
 python scripts/build_data.py && npm run build      # with today's data
 ```
 
